@@ -1,0 +1,33 @@
+The following is a list of applications and games tested with the OpenVRDesktopDisplayPortal.
+
+#### Mirrored from:
+| App Name      | Working       | Not working  |
+|:------------- |:-------------:|:------------:|
+| Firefox       | ☑             |              |
+| Hulu          | ☑             |              |
+| Netflix       | ☑             |              |
+| Skype         | ☑             |              |
+| VLC           | ☑             |              |
+| Youtube       | ☑             |              |
+#### Mirrored to:
+(This just tracks which games support SteamVR overlays since they should otherwise work in every SteamVR game)
+
+(Should work in all games on the Vive, but it will be noted here if we find any that do not)
+
+| SteamVR App Name                | Working       | Not working (Vive) | Not working (Rift) | Links |
+|:------------------------------- |:-------------:|:------------------:|:------------------:|:-----:|
+| Budget Cuts Demo                | ☑             |                    | ?                   | |
+| Cosmic Trip                     | ☑             |                    | ?                   | |
+| Cyberpong VR                    | ☑             |                    | ?                   | |
+| Elite Dangerous                 | ?             |                    | ☒?                 | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4) [2](https://www.reddit.com/r/SteamVR/comments/4jc1u1/steamvr_overlay_not_working_with_oculus_rift_some/d37jgzn) |
+| [H3VR](http://store.steampowered.com/app/450540/) | ☑ |              | ?                   | |
+| Job Simulator                   | ☑             |                    | ?                   | |
+| Keep Talking and Nobody Explodes| ☑             |                    | ☒?                 | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4) |
+| New Retro Arcade: Neon          | ☑             |                    | ?                   | |
+| Project Cars                    | ☑             |                    | ☒?                 | [1](https://www.reddit.com/r/SteamVR/comments/4jc1u1/steamvr_overlay_not_working_with_oculus_rift_some/) |
+| Raw Data                        | ☑             |                    | ?                   | [1](https://www.youtube.com/watch?v=04B5kRfHbZo&t=19m40s) |
+| Subnautica                      | ?             |                    | ☒?                 | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4) |
+| The Brookhaven Experiment       | ☑             |                    | ?                   | [1](https://www.youtube.com/watch?v=Jrt9I0RQp-w&t=2m27s) |
+| Tabletop Simulator              | ☑             |                    | ?                   | |
+| TiltBrush                       | ☑             |                    | ?                   | [1](https://gfycat.com/TautHopefulFieldmouse) [2](https://www.youtube.com/watch?v=tpqIQ5UkGrY) |
+| The Lab                         | ☑             |                    | ?                   | |
