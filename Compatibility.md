@@ -4,11 +4,14 @@ The following is a list of applications and games tested with the OpenVRDesktopD
 | App Name      | Working       | Not working  |
 |:------------- |:-------------:|:------------:|
 | Firefox       | ☑             |              |
-| Hulu          | ☑             |              |
-| Netflix       | ☑             |              |
+| Hulu¹          | ☑             |              |
+| Netflix¹       | ☑             |              |
 | Skype         | ☑             |              |
 | VLC           | ☑             |              |
-| Youtube       | ☑             |              |
+| Youtube¹       | ☑             |              |
+
+¹: Tested through Firefox.
+
 #### Mirrored to:
 (This just tracks which games support SteamVR overlays since they should otherwise work in every SteamVR game)
 
