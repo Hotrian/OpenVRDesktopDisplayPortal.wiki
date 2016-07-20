@@ -22,7 +22,7 @@ The following is a list of applications and games tested with the OpenVRDesktopD
 | Budget Cuts Demo                | ☑             |                    | ?                   | |
 | Cosmic Trip                     | ☑             |                    | ?                   | |
 | Cyberpong VR                    | ☑             |                    | ?                   | |
-| Elite Dangerous                 | ?             |                    | ☒?                 | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4) [2](https://www.reddit.com/r/SteamVR/comments/4jc1u1/steamvr_overlay_not_working_with_oculus_rift_some/d37jgzn) |
+| Elite Dangerous                 | ☑             |                    | ☒?                 | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4) [2](https://www.reddit.com/r/SteamVR/comments/4jc1u1/steamvr_overlay_not_working_with_oculus_rift_some/d37jgzn) [3](https://www.reddit.com/r/Vive/comments/4tot8u/my_new_overlay_program_lets_you_put_your_favorite/d5jhq8o)|
 | [H3VR](http://store.steampowered.com/app/450540/) | ☑ |              | ?                   | |
 | Job Simulator                   | ☑             |                    | ?                   | |
 | Keep Talking and Nobody Explodes| ☑             |                    | ☒?                 | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4) |
