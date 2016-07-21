@@ -1,17 +1,23 @@
 The following is a list of applications and games tested with the OpenVRDesktopDisplayPortal.
 
+====
 #### Mirrored from:
-| App Name      | Working       | Not working  |
-|:------------- |:-------------:|:------------:|
-| Firefox       | ☑             |              |
-| Hulu¹          | ☑             |              |
-| Netflix¹       | ☑             |              |
-| Skype         | ☑             |              |
-| VLC           | ☑             |              |
-| Youtube¹       | ☑             |              |
 
-¹: Tested through Firefox.
+Direct Capture is currently the fastest method for capturing, but not all Applications will accept being captured in Direct Mode. You can toggle Direct Capture with the toggle on the very top left.
 
+| App Name      | Direct Capture | Indirect Capture  | Not working  |
+|:------------- |:-------------:|:------------:|:------------:|
+| Chrome         |               | ☑            |              |
+| Firefox       | ☑             |              |              |
+| Hulu¹          | ☑             |              |              |
+| Netflix¹       | ☑             |              |              |
+| Skype         | ☑             |              |              |
+| VLC           | ☑             |              |              |
+| Youtube¹       | ☑             |              |              |
+
+¹: Firefox Recommended, also works in Chrome, but Chrome does not like Direct Capture.
+
+====
 #### Mirrored to:
 (This just tracks which games support SteamVR overlays since they should otherwise work in every SteamVR game)
 
