@@ -17,7 +17,7 @@ The following is a list of applications and games tested with the OpenVRDesktopD
 
 (Should work in all games on the Vive, but it will be noted here if we find any that do not)
 
-| SteamVR App Name                | Working       | Not working (Vive) | Not working (Rift) | Links |
+| SteamVR App Name                | Working       | Not working (Vive) | Not working (Rift)¹ | Links |
 |:------------------------------- |:-------------:|:------------------:|:------------------:|:-----:|
 | Budget Cuts Demo                | ☑             |                    | ?                   | |
 | Cosmic Trip                     | ☑             |                    | ?                   | |
@@ -34,3 +34,5 @@ The following is a list of applications and games tested with the OpenVRDesktopD
 | Tabletop Simulator              | ☑             |                    | ?                   | |
 | TiltBrush                       | ☑             |                    | ?                   | [1](https://gfycat.com/TautHopefulFieldmouse) [2](https://www.youtube.com/watch?v=tpqIQ5UkGrY) |
 | The Lab                         | ☑             |                    |                     | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4#issuecomment-231500900) |
+
+¹: We have at least [one confirmation](https://www.reddit.com/r/EliteDangerous/comments/4tr3gx/you_can_now_watch_netflixyoutubemovies_in_elite/d5khcj0?context=3) that you _might_ be able to use [Revive](https://github.com/LibreVR/Revive) to trick those Rift games into drawing through SteamVR instead of Direct-To-Rift. It will be funny if this turns out to be a solution :). Please test it out if you can!
