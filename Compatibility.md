@@ -33,4 +33,4 @@ The following is a list of applications and games tested with the OpenVRDesktopD
 | The Brookhaven Experiment       | ☑             |                    | ?                   | [1](https://www.youtube.com/watch?v=Jrt9I0RQp-w&t=2m27s) |
 | Tabletop Simulator              | ☑             |                    | ?                   | |
 | TiltBrush                       | ☑             |                    | ?                   | [1](https://gfycat.com/TautHopefulFieldmouse) [2](https://www.youtube.com/watch?v=tpqIQ5UkGrY) |
-| The Lab                         | ☑             |                    | ?                   | |
+| The Lab                         | ☑             |                    | ☑                   | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4#issuecomment-231500900) |
