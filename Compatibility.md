@@ -5,15 +5,21 @@ The following is a list of applications and games tested with the OpenVRDesktopD
 
 Direct Capture is currently the fastest method for capturing, but not all Applications will accept being captured in Direct Mode. You can toggle Direct Capture with the toggle on the very top left.
 
-| App Name      | Direct Capture | Indirect Capture  | Not working  |
-|:------------- |:-------------:|:------------:|:------------:|
-| Chrome         |               | ☑            |              |
-| Firefox       | ☑             |              |              |
-| Hulu¹          | ☑             |              |              |
-| Netflix¹       | ☑             |              |              |
-| Skype         | ☑             |              |              |
-| VLC           | ☑             |              |              |
-| Youtube¹       | ☑             |              |              |
+
+
+| App Name      | Direct Capture Supported | Indirect Capture Only | Not working  |
+|:------------- |:------------------------:|:---------------------:|:------------:|
+| Chrome        |                          | ☑                     |              |
+| Discord       | ☑                        |                       |              |
+| Firefox       | ☑                        |                       |              |
+| Hulu¹         | ☑                        |                       |              |
+| Netflix¹      | ☑                        |                       |              |
+| Skype         | ☑                        |                       |              |
+| Steam         | ☑                        |                       |              |
+| Steam Chat    | ☑                        |                       |              |
+| SteamVR Status|                          | ☑                     |              |
+| VLC           | ☑                        |                       |              |
+| Youtube¹      | ☑                        |                       |              |
 
 ¹: Firefox Recommended, also works in Chrome, but Chrome does not like Direct Capture.
 
