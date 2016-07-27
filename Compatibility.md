@@ -20,6 +20,8 @@ Direct Capture is currently the fastest method for capturing, but not all Applic
 | SteamVR Status|                          | ☑                     |              |
 | VLC           | ☑                        |                       |              |
 | Youtube¹      | ☑                        |                       |              |
+| Windows 10 Photo App      |                         | ☑                      |              |
+| Windows Photo Viewer      | ☑                        |                       |              |
 
 ¹: Firefox Recommended, also works in Chrome, but Chrome does not like Direct Capture.
 
