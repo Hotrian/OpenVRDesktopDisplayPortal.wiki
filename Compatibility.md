@@ -7,9 +7,9 @@ Direct Capture is currently the fastest method for capturing, but not all Applic
 
 
 
-| App Name      | Direct Capture Supported | Indirect Capture Only | Not working  |
+| App Name      | GDI Direct Capture | GDI Indirect Capture Only | Not working  |
 |:------------- |:------------------------:|:---------------------:|:------------:|
-| Chrome        |                          | ☑                     |              |
+| Chrome        | ☑²                       |                      |              |
 | Discord       | ☑                        |                       |              |
 | Firefox       | ☑                        |                       |              |
 | Hulu¹         | ☑                        |                       |              |
@@ -24,6 +24,8 @@ Direct Capture is currently the fastest method for capturing, but not all Applic
 | Windows Photo Viewer      | ☑                        |                       |              |
 
 ¹: Firefox Recommended, also works in Chrome, but Chrome does not like Direct Capture.
+
+²: Chrome works okay in Direct Capture if you [Disable Hardware Acceleration](http://ccm.net/faq/35743-google-chrome-how-to-disable-hardware-acceleration). 
 
 ====
 #### Mirrored to:
