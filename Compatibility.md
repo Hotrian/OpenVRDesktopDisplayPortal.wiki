@@ -4,7 +4,8 @@
 ### Table of Contents
   - [Applications Mirrored From](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#mirrored-from)
   - [Games Mirrored To](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#mirrored-to)
-  - [Controller Support](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#controller-integration)
+  - [Games that Support Controller Interaction](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#controller-integration)
+  - [Applications that Support Mouse Simulation](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#mouse-simulation-support)
 
 
 ====
