@@ -1,4 +1,10 @@
 The following is a list of applications and games tested with the OpenVRDesktopDisplayPortal.
+====
+#### Table of Contents
+  - [Applications Mirrored From](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#mirrored-from)
+  - [Games Mirrored To](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#mirrored-to)
+  - [Controller Support](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#controller-integration)
+
 
 ====
 #### Mirrored from:
@@ -62,12 +68,18 @@ Some games might request Exclusive Access to the controllers and prevent interac
 
 If you find that interaction doesn't work, try opening and closing the SteamVR Dashboard menu by hitting the System button on the controller (the button below the Touchpad on the Vive Controller), this seems to fix this issue.
 
-| SteamVR App Name                | Grabbing Works| Mouse Works | Links |
-|:------------------------------- |:-------------:|:-----------:|:-----:|
-| Budget Cuts                     | ☑             | ☑          |       |
-| Cosmic Trip                     | ☑             | ☑          |       |
-| Hover Junkers                   | ☑             | ☑          |       |
-| Job Simulator                   | ☑             | ☑          |       |
-| Out Of Ammo                     | ☑             | ☑          |       |
-| The Lab                         | ☑             | ☑          |       |
-| TiltBrush                       | ☑             | ☑          |       |
+| SteamVR App Name             | Grabbing Works| Mouse Works | Links |
+|:---------------------------- |:-------------:|:-----------:|:-----:|
+| Budget Cuts                  | ☑             | ☑          |       |
+| Cosmic Trip                  | ☑             | ☑          |       |
+| Hover Junkers                | ☑             | ☑          |       |
+| Job Simulator                | ☑             | ☑          |       |
+| Out Of Ammo                  | ☑             | ☑          |       |
+| The Lab                      | ☑             | ☑          |       |
+| SteamVR Chaperone Tron Mode  | ☑¹            | ☑¹         |       |
+| SteamVR Dashboard            | ☑¹            | ☑¹         |       |
+| SteamVR Dashboard Menu       | ☒¹            | ☒¹         |       |
+| SteamVR Tron Mode            | ☒¹            | ☒¹         |       |
+| TiltBrush                    | ☑             | ☑          |       |
+
+¹: Controller Integration works on the SteamVR Dashboard, but is disabled when you open the Dashboard Menu. The Tron Mode that occurs when you double tap the System Button also breaks interaction, but the Outline Tron Mode that occurs when you get close to chaperone (if enabled) works fine :).
