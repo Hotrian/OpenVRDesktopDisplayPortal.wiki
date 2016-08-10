@@ -107,6 +107,6 @@ Some applications require OVRDDP has been launched as Admin in order to accept C
 | Windows Explorer | ☑                    | ☑                   | F    |
 
 Mode Key:
-F = Full Interaction
-W = Window On Top
-S = Send Clicks Only
+- F = Full Interaction
+- W = Window On Top
+- S = Send Clicks Only
