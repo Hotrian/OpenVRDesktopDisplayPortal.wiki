@@ -1,16 +1,16 @@
 **The following is a list of applications and games tested with the OVRDDP.**
 
 ====
-#### Table of Contents
+### Table of Contents
   - [Applications Mirrored From](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#mirrored-from)
   - [Games Mirrored To](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#mirrored-to)
   - [Controller Support](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#controller-integration)
 
 
 ====
-#### Mirrored from:
+### Mirrored from:
 
-Direct Capture is currently the fastest method for capturing, but not all Applications will accept being captured in Direct Mode. You can toggle Direct Capture with the toggle on the very top left.
+Direct Capture is currently the fastest method for capturing, but not all Applications will accept being captured in Direct Mode. You can change capture mode with the Dropdown in the Top Left of the Desktop Application View.
 
 
 
@@ -35,7 +35,7 @@ Direct Capture is currently the fastest method for capturing, but not all Applic
 ²: Chrome works okay in Direct Capture if you [Disable Hardware Acceleration](http://ccm.net/faq/35743-google-chrome-how-to-disable-hardware-acceleration). 
 
 ====
-#### Mirrored to:
+### Mirrored to:
 (This just tracks which games support SteamVR overlays since they should otherwise work in every SteamVR game)
 
 (Should work in all games on the Vive, but it will be noted here if we find any that do not)
@@ -63,9 +63,9 @@ Direct Capture is currently the fastest method for capturing, but not all Applic
 ²: It seems that Project Cars does some trickery, where it draws to an overlay somehow? See [here](http://i.imgur.com/yevH20S.jpg), the central part of your view seems to be an overlay that can draw on top of other overlays (OpenVRDesktopDisplayPortal & OpenVRTwitchChat are both featured in this picture). Notice even the SteamVR Notification at the bottom is being drawn on top of. Even more annoying, it's at an angle, so where you'll have to move _these_ overlays to draw on top of it, changes based on the Y position. You can get around this by setting the Z to something like -.8, and the Scale to something like .2. For OpenVRTwitchChat I had to set the Z to -1.8 for some reason.
 
 ====
-#### Controller Integration:
+### Controller Integration:
 
-Some games might request Exclusive Access to the controllers and prevent interaction, but I haven't found any yet. 
+These games support Controller Interaction (including mouse simulation). Some games might request Exclusive Access to the controllers and prevent interaction, but I haven't found any yet. 
 
 If you find that interaction doesn't work, try opening and closing the SteamVR Dashboard menu by hitting the System button on the controller (the button below the Touchpad on the Vive Controller), this seems to fix this issue.
 
@@ -90,3 +90,17 @@ If you find that grabbing works but mouse does not, try launching OVRDDP as Admi
 | TiltBrush                    | ☑             | ☑          |       |
 
 ¹: Controller Integration works on the SteamVR Dashboard, but is disabled when you open the Dashboard Menu. The Tron Mode that occurs when you double tap the System Button also breaks interaction, but the Outline Tron Mode that occurs when you get close to chaperone (if enabled) works fine :).
+
+====
+### Mouse Simulation Support:
+
+This list currently only tracks whether or not a given application supports Click Simulation, and does not currently track which Interaction Mode was used. If an application below is listed as working, and you find that it does not, first try opening and closing the SteamVR Dashboard Menu (the button below the Touchpad on the Vive Controller), as this seems to fix this issue in many cases. If that does not work, try using a different Interaction Mode. If _that_ does not work, try launching OVRDDP as Admin.
+
+Some applications require OVRDDP has been launched as Admin in order to accept Click Simulation.
+
+| App Name     | Clicks Work Normally | Clicks Work as Admin | Link |
+|:------------ |:--------------------:|:--------------------:|:----:|
+| Task Manager | ☒                    | ☑                   |      |
+| VLC          | ☑                    | ☑                   |      |
+
+This list is a little pathetic right now but bare with me here...
