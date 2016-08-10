@@ -69,6 +69,8 @@ Some games might request Exclusive Access to the controllers and prevent interac
 
 If you find that interaction doesn't work, try opening and closing the SteamVR Dashboard menu by hitting the System button on the controller (the button below the Touchpad on the Vive Controller), this seems to fix this issue.
 
+**Currently only Vive controllers have been tested! Touch controllers should work too, but haven't been tested by the author!**
+
 | SteamVR App Name             | Grabbing Works| Mouse Works | Links |
 |:---------------------------- |:-------------:|:-----------:|:-----:|
 | Budget Cuts                  | ☑             | ☑          |       |
