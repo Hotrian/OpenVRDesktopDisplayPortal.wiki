@@ -48,9 +48,26 @@ Direct Capture is currently the fastest method for capturing, but not all Applic
 | Subnautica                      | ?             |                    | ☒?                 | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4) |
 | The Brookhaven Experiment       | ☑             |                    | ?                   | [1](https://www.youtube.com/watch?v=Jrt9I0RQp-w&t=2m27s) |
 | Tabletop Simulator              | ☑             |                    | ?                   | |
-| TiltBrush                       | ☑             |                    | ?                   | [1](https://gfycat.com/TautHopefulFieldmouse) [2](https://www.youtube.com/watch?v=tpqIQ5UkGrY) |
 | The Lab                         | ☑             |                    |                     | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4#issuecomment-231500900) |
+| TiltBrush                       | ☑             |                    | ?                   | [1](https://gfycat.com/TautHopefulFieldmouse) [2](https://www.youtube.com/watch?v=tpqIQ5UkGrY) |
 
 ¹: We have at least [one confirmation](https://www.reddit.com/r/EliteDangerous/comments/4tr3gx/you_can_now_watch_netflixyoutubemovies_in_elite/d5khcj0?context=3) that you _might_ be able to use [Revive](https://github.com/LibreVR/Revive) to trick those Rift games into drawing through SteamVR instead of Direct-To-Rift. It will be funny if this turns out to be a solution :). Please test it out if you can!
 
 ²: It seems that Project Cars does some trickery, where it draws to an overlay somehow? See [here](http://i.imgur.com/yevH20S.jpg), the central part of your view seems to be an overlay that can draw on top of other overlays (OpenVRDesktopDisplayPortal & OpenVRTwitchChat are both featured in this picture). Notice even the SteamVR Notification at the bottom is being drawn on top of. Even more annoying, it's at an angle, so where you'll have to move _these_ overlays to draw on top of it, changes based on the Y position. You can get around this by setting the Z to something like -.8, and the Scale to something like .2. For OpenVRTwitchChat I had to set the Z to -1.8 for some reason.
+
+====
+#### Controller Integration:
+
+Some games might request Exclusive Access to the controllers and prevent interaction, but I haven't found any yet. 
+
+If you find that interaction doesn't work, try opening and closing the SteamVR Dashboard menu by hitting the System button on the controller (the button below the Touchpad on the Vive Controller), this seems to fix this issue.
+
+| SteamVR App Name                | Grabbing Works| Mouse Works | Links |
+|:------------------------------- |:-------------:|:-----------:|:-----:|
+| Budget Cuts                     | ☑             | ☑          |       |
+| Cosmic Trip                     | ☑             | ☑          |       |
+| Hover Junkers                   | ☑             | ☑          |       |
+| Job Simulator                   | ☑             | ☑          |       |
+| Out Of Ammo                     | ☑             | ☑          |       |
+| The Lab                         | ☑             | ☑          |       |
+| TiltBrush                       | ☑             | ☑          |       |
