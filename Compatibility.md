@@ -1,4 +1,5 @@
-The following is a list of applications and games tested with the OpenVRDesktopDisplayPortal.
+**The following is a list of applications and games tested with the OpenVRDesktopDisplayPortal.**
+
 ====
 #### Table of Contents
   - [Applications Mirrored From](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#mirrored-from)
