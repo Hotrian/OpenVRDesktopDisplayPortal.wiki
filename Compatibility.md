@@ -1,4 +1,4 @@
-**The following is a list of applications and games tested with the OpenVRDesktopDisplayPortal.**
+**The following is a list of applications and games tested with the OVRDDP.**
 
 ====
 #### Table of Contents
