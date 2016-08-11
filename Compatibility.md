@@ -58,7 +58,7 @@ Direct Capture is currently the fastest method for capturing, but not all Applic
 | Tabletop Simulator              | ☑             |                    | ?                   | |
 | The Lab                         | ☑             |                    |                     | [1](https://github.com/Hotrian/OpenVRTwitchChat/issues/4#issuecomment-231500900) |
 | TiltBrush                       | ☑             |                    | ?                   | [1](https://gfycat.com/TautHopefulFieldmouse) [2](https://www.youtube.com/watch?v=tpqIQ5UkGrY) |
-| WarThunder                      | ?             | ?                   | ☒                   | [1](https://www.reddit.com/r/virtualreality/comments/4vaf4q/how_to_overlay_any_window_from_your_desktop/d5xc4gq?context=10000) |
+| WarThunder                      | ?             | ?                   | ☒?                   | [1](https://www.reddit.com/r/virtualreality/comments/4vaf4q/how_to_overlay_any_window_from_your_desktop/d5xc4gq?context=10000) |
 
 ¹: We have at least [one confirmation](https://www.reddit.com/r/EliteDangerous/comments/4tr3gx/you_can_now_watch_netflixyoutubemovies_in_elite/d5khcj0?context=3) that you _might_ be able to use [Revive](https://github.com/LibreVR/Revive) to trick those Rift games into drawing through SteamVR instead of Direct-To-Rift. It will be funny if this turns out to be a solution :). Please test it out if you can!
 
