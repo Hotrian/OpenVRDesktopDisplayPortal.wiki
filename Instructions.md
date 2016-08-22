@@ -129,7 +129,7 @@ You can Save and Load Overlay settings using [Desktop Control Key](https://githu
 
 1. This Dropdown controls the Click API used when you aim at the Overlay in VR and pull the trigger. SendInput is the most reliable, and works on every application that has been tested, though OVRDDP must be launched as Admin to simulate clicks to some applications.
 2. This Toggle controls whether or not the Target Application will be brought to the front when you aim at the Overlay in VR. This can be useful primarily in combination with 3.
-3. This Toggle controls whether or not the Desktop Cursor is moved to match your aim in VR. In combination with 2, this allows for the Target Application to respond to your aim, such as highlighting buttons when you aim at them.
+3. This Toggle controls whether or not the Desktop Cursor is moved to match your aim in VR. In combination with #2, this allows for the Target Application to respond to your aim, such as highlighting buttons when you aim at them.
 4. This Toggle controls whether or not the Desktop Cursor will be visible from VR. When this is Enabled, you can move your actual cursor over the Target Application and the cursor in VR will move to match it, as long as you are not currently aiming at the Overlay.
 5. This Toggle controls whether or not the Target Application will be brought to the front when your actual cursor moves over it. This can help a lot with interacting with the window without removing the HMD, as it will always move to the top so you can click on it, instead of fumbling around with Alt+Tab until it is on top.
 6. This Toggle controls whether or not the cursor will auto-hide when you stop moving the actual cursor for a few seconds, but it is still hovering over the Target Application.
@@ -138,7 +138,7 @@ You can Save and Load Overlay settings using [Desktop Control Key](https://githu
 9. This Toggle controls whether or not the "Grab" action is enabled in VR. See [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls).
 10. This Toggle controls whether or not the "Scale" action is enabled in VR. See [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls).
 11. This Button controls the Color of the Outline of the Overlay when no other color is being used. You can use this to add an Outline to the Overlay so that it is a bit more visible. Click the Button to open the Color Picker.
-12. This Button controls the Color of the Outline of the Overlay when you are aiming at it, or when your actual cursor moves over the Target Application if 4 is enabled.
+12. This Button controls the Color of the Outline of the Overlay when you are aiming at it, or when your actual cursor moves over the Target Application if #4 is enabled.
 13. This Button controls the Color of the Outline of the Overlay when one of your controllers is touching it, or when you are performing a "grab" action.
 14. This Button controls the Color of the Outline of the Overlay when you are performing a "scale" action.
 15. This Toggle controls whether or not Haptic Feedback will be used. If Enabled, the controller will rumble a bit when you aim at the overlay, when you touch it, and while you are scaling it.
