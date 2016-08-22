@@ -20,6 +20,7 @@
 - [Adjusting the Overlay's Size and Transparency](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#adjusting-the-overlays-size-and-transparency)
 - [Saving/Loading 'Profiles'](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#savingloading-profiles)
 - [Additional Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#additional-settings)
+- [Color Picker](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#color-picker)
 
 ====
 ### Desktop Control Key
@@ -137,8 +138,18 @@ You can Save and Load Overlay settings using [Desktop Control Key](https://githu
 8. This Dropdown controls the image used on the Backside of the Overlay. This can make the Overlay feel a bit more 'physical' as it has a front and backside. You may want to select "None" if your goal is to attach the Overlay to the backside of one of your controllers, that way when you turn it away from you it becomes completely invisible.
 9. This Toggle controls whether or not the "Grab" action is enabled in VR. See [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls).
 10. This Toggle controls whether or not the "Scale" action is enabled in VR. See [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls).
-11. This Button controls the Color of the Outline of the Overlay when no other color is being used. You can use this to add an Outline to the Overlay so that it is a bit more visible. Click the Button to open the Color Picker.
-12. This Button controls the Color of the Outline of the Overlay when you are aiming at it, or when your actual cursor moves over the Target Application if #4 is enabled.
-13. This Button controls the Color of the Outline of the Overlay when one of your controllers is touching it, or when you are performing a "grab" action.
-14. This Button controls the Color of the Outline of the Overlay when you are performing a "scale" action.
+11. This Button controls the Color of the Outline of the Overlay when no other color is being used. You can use this to add an Outline to the Overlay so that it is a bit more visible. Click the Button to open the Color Picker. See [Color Picker](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#color-picker).
+12. This Button controls the Color of the Outline of the Overlay when you are aiming at it, or when your actual cursor moves over the Target Application if #4 is enabled. See [Color Picker](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#color-picker).
+13. This Button controls the Color of the Outline of the Overlay when one of your controllers is touching it, or when you are performing a "grab" action. See [Color Picker](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#color-picker).
+14. This Button controls the Color of the Outline of the Overlay when you are performing a "scale" action. See [Color Picker](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#color-picker).
 15. This Toggle controls whether or not Haptic Feedback will be used. If Enabled, the controller will rumble a bit when you aim at the overlay, when you touch it, and while you are scaling it.
+
+====
+### Color Picker
+![cp](http://image.prntscr.com/image/4de3ad0639e84bce871ab75795d2f850.png)
+
+The Color Picker allows you to select from any color, using whatever method you prefer. You can select the color using the hue slider and color picker box, or you can select it using the Red/Green/Blue sliders, or using the Hue/Saturation/Value sliders. You can even use a color in HEX format by pasting the applicable string into the Input Field at the top right of the Color Picker and pressing Enter.
+
+You can control the Transparency as well, using the bottom slider marked "A".
+
+When you are finished, click Accept if you are happy with your changes, or Cancel to close the Color Picker without saving.
