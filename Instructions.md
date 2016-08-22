@@ -3,15 +3,15 @@
 **The following is a list of instructions and controls for OpenVRDesktopDisplayPortal.**
 
 ====
-### Table of Contents
-
-====
 ### Quick Start
 - Select an Application in the Top Left, as well as control the cropping and width/height of the target application
 - Control the Overlay's position and rotation in the Bottom Left
 - Control the Overlay's transparency, scale, and animation in the Bottom Right.
-- Save and Load profiles in the Top Left.
+- Save and Load profiles in the Top Right.
 - Advanced settings under "Additional Settings" button in the Top Left. Click again to close.
+
+====
+### Table of Contents
 
 ====
 ### Desktop Control Key
