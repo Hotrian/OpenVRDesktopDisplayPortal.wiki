@@ -56,9 +56,9 @@
 
 ====
 ### VR Specific Controls
-- If a Click API is enabled (see [Additional Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#additional-settings) #1), you can aim at the overlay and pull the trigger to send a Left Click, click the Touchpad to send a Right Click, or click the Grips to send a Middle Click to the Target Application.
+- If a Click API is enabled (see [Additional Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#additional-settings) #1), you can aim at the Overlay and pull the trigger to send a Left Click, click the Touchpad to send a Right Click, or click the Grips to send a Middle Click to the Target Application.
 - If Grab is enabled (see [Additional Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#additional-settings) #9) you can Grab the Overlay by touching it with your controller and pressing and holding the trigger on that controller. While Grabbing you can move/rotate the Overlay as well as start a Scale action.
-- If Scale is enabled, you can Scale the overlay by first Grabbing it as mentioned in the last step, then holding the trigger on your other controller and moving the controllers further apart or closer together.
+- If Scale is enabled, you can Scale the Overlay by first Grabbing it as mentioned in the last step, then holding the trigger on your other controller and moving the controllers further apart or closer together.
 
 **Important Notes**
 - _Only World and Controller Overlays currently support Aim/Click._
@@ -142,7 +142,7 @@ You can Save and Load Overlay settings using [Desktop Control Key](https://githu
 12. This Button controls the Color of the Outline of the Overlay when you are aiming at it, or when your actual cursor moves over the Target Application if #4 is enabled. See [Color Picker](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#color-picker).
 13. This Button controls the Color of the Outline of the Overlay when one of your controllers is touching it, or when you are performing a "grab" action. See [Color Picker](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#color-picker).
 14. This Button controls the Color of the Outline of the Overlay when you are performing a "scale" action. See [Color Picker](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#color-picker).
-15. This Toggle controls whether or not Haptic Feedback will be used. If Enabled, the controller will rumble a bit when you aim at the overlay, when you touch it, and while you are scaling it.
+15. This Toggle controls whether or not Haptic Feedback will be used. If Enabled, the controller will rumble a bit when you aim at the Overlay, when you touch it, and while you are scaling it.
 
 ====
 ### Color Picker
