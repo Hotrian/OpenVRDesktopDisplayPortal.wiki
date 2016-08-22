@@ -14,6 +14,7 @@
 ### Table of Contents
 - [Desktop Control Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key)
 - [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls)
+- [Hotkeys](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#hotkeys)
 - [Selecting an Application](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#selecting-an-application)
 - [Putting an Overlay where you want it](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#putting-the-overlay-where-you-want-it)
 - [Adjusting the Overlay's Size and Transparency](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#adjusting-the-overlays-size-and-transparency)
@@ -61,6 +62,22 @@
 **Important Notes**
 - _Only World and Controller Overlays currently support Aim/Click._
 - _Only World Overlays currently support Grab and/or Scale._
+
+====
+### Hotkeys
+
+Hotkeys only work while the application has focus.
+
+ - Position:
+   - X-/X+ = Q/W
+    - Y-/Y+ = A/S
+    - Z-/Z+ = Z/X
+ - Rotation:
+   - X-/X+ (Pitch) = E/R
+    - Y-/Y+ (Yaw) = D/F
+    - Z-/Z+ (Roll) = C/V
+ - Other:
+   - Toggle Overlay On/Off = Spacebar
 
 ====
 ### Selecting an Application
