@@ -1,6 +1,6 @@
 **The following is a list of instructions and controls for OpenVRDesktopDisplayPortal.**
 
-**This article has been updated for v1.0.6 and may contain information not available in the current release.**
+**This article has been updated for v1.0.6 and may contain information on features not available in the current release.**
 
 ====
 ### Quick Start
