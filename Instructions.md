@@ -1,6 +1,6 @@
-# This Document is Under Construction.
-
 **The following is a list of instructions and controls for OpenVRDesktopDisplayPortal.**
+
+**This article has been updated for v1.0.6 and may contain information not available in the current release.**
 
 ====
 ### Quick Start
@@ -12,6 +12,13 @@
 
 ====
 ### Table of Contents
+- [Desktop Control Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key)
+- [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls)
+- [Selecting an Application](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#selecting-an-application)
+- [Putting an Overlay where you want it](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#putting-the-overlay-where-you-want-it)
+- [Adjusting the Overlay's Size and Transparency](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#adjusting-the-overlays-size-and-transparency)
+- [Saving/Loading 'Profiles'](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#savingloading-profiles)
+- [Additional Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#additional-settings)
 
 ====
 ### Desktop Control Key
@@ -50,17 +57,53 @@
 - If Grab is enabled (see [Additional Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#additional-settings) #9) you can Grab the Overlay by touching it with your controller and pressing and holding the trigger on that controller. While Grabbing you can move/rotate the Overlay as well as start a Scale action.
 - If Scale is enabled, you can Scale the overlay by first Grabbing it as mentioned in the last step, then holding the trigger on your other controller and moving the controllers further apart or closer together.
 
+**Important Notes**
+- _Only World and Controller Overlays currently support Aim/Click._
+- _Only World Overlays currently support Grab and/or Scale._
+
 ====
 ### Selecting an Application
+You can Select an Application using [Desktop Control Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key) #2. You can Refresh the list of Applications by opening and closing the Dropdown, pressing the refresh button just to the right, or it will refresh automatically every few seconds. All you have to do is click the Dropdown then click the desired application. If you don't see the application you are looking for, try closing and reopening the Dropdown and it should pop up.
 
 ====
 ### Putting the Overlay where you want it
+You can Move the Overlay using [Desktop Control Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key) #5, or by "Grabbing" the Overlay and moving it as desired (see [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls)). The Overlay can be attached to the World, the Screen, or to one of the Controllers. Check out some of the Default Profiles in the top right for examples (see [Saving/Loading 'Profiles'](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#savingloading-profiles)).
+
+**Important Notes**
+- _Only World Overlays currently support being Grabbed._
 
 ====
 ### Adjusting the Overlay's Size and Transparency
+You can Resize the Overlay and adjust it's Transparency using [Desktop Control Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key) #11 and #12, respectively. You can also Resize the Overlay using the Grab and Scale action if they are enabled (see [Additional Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#additional-settings) #9 and #10 and [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls)).
+
+You can also set the Overlay to change size/transparency when you are looking at it using [Desktop Control Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key) #13. If an animation is selected, the appropriate Input Fields will also be enabled and you can adjust the end size/transparency using [Desktop Control Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key) #14 and #15 and the speeds using #16 and #17.
+
+**Important Notes**
+- _Only World Overlays currently support being Grabbed and/or Scaled from VR._
 
 ====
 ### Saving/Loading 'Profiles'
+You can Save and Load Overlay settings using [Desktop Control Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key) #10.
+
+**To load a profile:**
+- Select it using the Profile Dropdown.
+- Press Load.
+
+**To save a profile:**
+- Make sure you have the correct Profile selected in the Dropdown as it will be overwritten.
+- Press Save.
+
+**To save a _new_ profile:**
+- Select "New.." in the Profile Dropdown.
+- Press Save.
+- The lower controls will activate,
+- Type the profile name into the Input Field
+- Press the new Save button.
+
+**To delete a profile:**
+- Select the desired Profile in the Dropdown.
+- Press the Delete button once to initiate the deletion.
+- Press the Delete button a second time to confirm deletion.
 
 ====
 ### Additional Settings
@@ -74,8 +117,8 @@
 6. This Toggle controls whether or not the cursor will auto-hide when you stop moving the actual cursor for a few seconds, but it is still hovering over the Target Application.
 7. This Toggle controls the Filter Mode used on the captured image. This can make the picture a lot smoother, and can make the Overlay look a lot nicer. 'Point' Filtering is the same as No Filtering.
 8. This Dropdown controls the image used on the Backside of the Overlay. This can make the Overlay feel a bit more 'physical' as it has a front and backside. You may want to select "None" if your goal is to attach the Overlay to the backside of one of your controllers, that way when you turn it away from you it becomes completely invisible.
-9. This Toggle controls whether or not the "Grab" action is enabled in VR.
-10. This Toggle controls whether or not the "Scale" action is enabled in VR.
+9. This Toggle controls whether or not the "Grab" action is enabled in VR. See [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls).
+10. This Toggle controls whether or not the "Scale" action is enabled in VR. See [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls).
 11. This Button controls the Color of the Outline of the Overlay when no other color is being used. You can use this to add an Outline to the Overlay so that it is a bit more visible. Click the Button to open the Color Picker.
 12. This Button controls the Color of the Outline of the Overlay when you are aiming at it, or when your actual cursor moves over the Target Application if 4 is enabled.
 13. This Button controls the Color of the Outline of the Overlay when one of your controllers is touching it, or when you are performing a "grab" action.
