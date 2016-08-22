@@ -45,6 +45,12 @@
 20. These Input Fields control the Crop settings for the Capture Region.
 
 ====
+### VR Specific Controls
+- If a Click API is enabled (see [Additional Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#additional-settings) #1), you can aim at the overlay and pull the trigger to send a Left Click, click the Touchpad to send a Right Click, or click the Grips to send a Middle Click to the Target Application.
+- If Grab is enabled (see [Additional Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#additional-settings) #9) you can Grab the Overlay by touching it with your controller and pressing and holding the trigger on that controller. While Grabbing you can move/rotate the Overlay as well as start a Scale action.
+- If Scale is enabled, you can Scale the overlay by first Grabbing it as mentioned in the last step, then holding the trigger on your other controller and moving the controllers further apart or closer together.
+
+====
 ### Selecting an Application
 
 ====
@@ -58,3 +64,20 @@
 
 ====
 ### Additional Settings
+![example2](http://i.imgur.com/KMfEPmG.png)
+
+1. This Dropdown controls the Click API used when you aim at the Overlay in VR and pull the trigger. SendInput is the most reliable, and works on every application that has been tested, though OVRDDP must be launched as Admin to simulate clicks to some applications.
+2. This Toggle controls whether or not the Target Application will be brought to the front when you aim at the Overlay in VR. This can be useful primarily in combination with 3.
+3. This Toggle controls whether or not the Desktop Cursor is moved to match your aim in VR. In combination with 2, this allows for the Target Application to respond to your aim, such as highlighting buttons when you aim at them.
+4. This Toggle controls whether or not the Desktop Cursor will be visible from VR. When this is Enabled, you can move your actual cursor over the Target Application and the cursor in VR will move to match it, as long as you are not currently aiming at the Overlay.
+5. This Toggle controls whether or not the Target Application will be brought to the front when your actual cursor moves over it. This can help a lot with interacting with the window without removing the HMD, as it will always move to the top so you can click on it, instead of fumbling around with Alt+Tab until it is on top.
+6. This Toggle controls whether or not the cursor will auto-hide when you stop moving the actual cursor for a few seconds, but it is still hovering over the Target Application.
+7. This Toggle controls the Filter Mode used on the captured image. This can make the picture a lot smoother, and can make the Overlay look a lot nicer. 'Point' Filtering is the same as No Filtering.
+8. This Dropdown controls the image used on the Backside of the Overlay. This can make the Overlay feel a bit more 'physical' as it has a front and backside. You may want to select "None" if your goal is to attach the Overlay to the backside of one of your controllers, that way when you turn it away from you it becomes completely invisible.
+9. This Toggle controls whether or not the "Grab" action is enabled in VR.
+10. This Toggle controls whether or not the "Scale" action is enabled in VR.
+11. This Button controls the Color of the Outline of the Overlay when no other color is being used. You can use this to add an Outline to the Overlay so that it is a bit more visible. Click the Button to open the Color Picker.
+12. This Button controls the Color of the Outline of the Overlay when you are aiming at it, or when your actual cursor moves over the Target Application if 4 is enabled.
+13. This Button controls the Color of the Outline of the Overlay when one of your controllers is touching it, or when you are performing a "grab" action.
+14. This Button controls the Color of the Outline of the Overlay when you are performing a "scale" action.
+15. This Toggle controls whether or not Haptic Feedback will be used. If Enabled, the controller will rumble a bit when you aim at the overlay, when you touch it, and while you are scaling it.
