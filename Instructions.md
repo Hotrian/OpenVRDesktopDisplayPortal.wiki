@@ -50,6 +50,7 @@
 18. This Button controls whether or not the size of the Target Application's window is locked. You can configure the size using the Input Fields marked as 21.
 19. This Button opens the Additional Settings panels. See Below for more information on Additional Settings.
 20. These Input Fields control the Crop settings for the Capture Region.
+21. These Input Fields control the width and height of the Target Application. This can be locked with #18 so the window will automatically be resized to the desired width/height in the event it is resized. This is extremely useful for programs like VLC which change their resolution to match the video being played.
 
 ====
 ### VR Specific Controls
