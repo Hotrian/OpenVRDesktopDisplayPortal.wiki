@@ -49,9 +49,9 @@
 15. This Input Field controls the end scale when it is being animated.
 16. This Input Field controls the rate at which the transparency changes when it is being animated.
 17. This Input Field controls the rate at which the scale changes when it is being animated.
-18. This Button controls whether or not the size of the Target Application's window is locked. You can configure the size using the Input Fields marked as 21.
+18. This Button controls whether or not the size of the Target Application's window is locked. You can configure the size using the Input Fields marked as 21. Turning this on will tell OVRDDP to resize the Target Application's window when it has been resized externally.
 19. This Button opens the Additional Settings panels. See Below for more information on Additional Settings.
-20. These Input Fields control the Crop settings for the Capture Region.
+20. These Input Fields control the Crop settings for the Capture Region. Changing these values allows you to customize the capture region so you aren't forced to capture the entire window; you can choose to capture just a region of a window. This is useful for example for cutting off the Controls on a Video Player, when you just want to capture the video.
 21. These Input Fields control the width and height of the Target Application. This can be locked with #18 so the window will automatically be resized to the desired width/height in the event it is resized. This is extremely useful for programs like VLC which change their resolution to match the video being played. Some Applications have a minimum/maximum size or will refuse being resized, but most applications can be resized this way, even if they don't normally allow being resized. A Flash Video for example running in "Full Screen" can be resized, even though you normally wouldn't be allowed to resize it.
 
 ====
