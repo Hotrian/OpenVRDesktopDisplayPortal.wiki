@@ -54,38 +54,50 @@
 ### Appearance Settings
 The Appearance of the Overlay (Animation, Scale, Transparency) can be changed using [Desktop Control Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key) #12.
 
-The Available Animations are: None, Alpha, Scale, AlphaAndScale, DodgeGaze.
+The Available Animations are: None, Alpha, Scale, AlphaAndScale, and DodgeGaze.
 - None does nothing, but you can still configure the Alpha (Transparency) and Scale.
 - Alpha/Scale/AlphaAndScale allows you to set the default Transparency (aka Alpha), and Scale, as well as the Transparency and Scale when you are looking directly at the Overlay.
 - DodgeGaze allows you to set the Transparency and Scale, as well as causing the Overlay to slide out of the way when you look at it.
 
 Transparency ranges from 0 to 1, where 1 is fully visible and 0 is invisible.
+
 Scale controls the Width and the Height is calculated automatically based on the aspect of the Target Application's Window. This number is in meters in VR space.
 
-Detailed Explanation:
-- None
-  - ![None](http://i.imgur.com/HyAq82f.png)
-  - 1. This Input Field controls the Transparency of the Overlay.
-  - 2. This Input Field controls the Scale of the Overlay.
-- Alpha/Scale/AlphaAndScale
-  - ![Alpha](http://i.imgur.com/EHAkoJa.png)
-  - In Alpha mode, the Transparency will change when you look at the Overlay.
-  - In Scale mode, the Size will change when you look at the Overlay.
-  - In AlphaAndScale mode, both the Transparency and the Size will change when you look at the Overlay.
-  - 1. This Input Field controls the Transparency when you are _not_ looking at the Overlay.
-  - 2. This Input Field controls the Transparency when you _are_ looking at the Overlay.
-  - 3. This Input Field controls the transition speed from #1 to #2.
-  - 4. This Input Field controls the Scale when you are _not_ looking at the Overlay.
-  - 5. This Input Field controls the Scale when you _are_ looking at the Overlay.
-  - 6. This Input Field controls the transition speed from #4 to #5.
-- DodgeGaze
-  - ![Dodge](http://i.imgur.com/FqZ89dv.png)
-  - In DodgeGaze mode, the Overlay will slide out of the way when you look at it.
-  - 1. This Input Field controls the Transparency of the Overlay.
-  - 2. This Input Field controls the Scale of the Overlay.
-  - 3. This Input Field controls the X offset when you look at the Overlay.
-  - 4. This Input Field controls the Y offset when you look at the Overlay.
-  - 5. This Input Field controls the transition speed from the Overlay's rest position to the Offset position and back again.
+**Detailed Explanation:**
+
+**None**
+
+![None](http://i.imgur.com/HyAq82f.png)
+
+1. This Input Field controls the Transparency of the Overlay.
+2. This Input Field controls the Scale of the Overlay.
+
+**Alpha/Scale/AlphaAndScale**
+
+![Alpha](http://i.imgur.com/EHAkoJa.png)
+
+- In Alpha mode, the Transparency will change when you look at the Overlay.
+- In Scale mode, the Size will change when you look at the Overlay.
+- In AlphaAndScale mode, both the Transparency and the Size will change when you look at the Overlay.
+
+1. This Input Field controls the Transparency when you are _not_ looking at the Overlay.
+2. This Input Field controls the Transparency when you _are_ looking at the Overlay.
+3. This Input Field controls the transition speed from #1 to #2.
+4. This Input Field controls the Scale when you are _not_ looking at the Overlay.
+5. This Input Field controls the Scale when you _are_ looking at the Overlay.
+6. This Input Field controls the transition speed from #4 to #5.
+
+**DodgeGaze**
+
+![Dodge](http://i.imgur.com/FqZ89dv.png)
+
+- In DodgeGaze mode, the Overlay will slide out of the way when you look at it.
+
+1. This Input Field controls the Transparency of the Overlay.
+2. This Input Field controls the Scale of the Overlay.
+3. This Input Field controls the X offset when you look at the Overlay. This number is in "widths", where 1 will cause the Overlay to move by it's full width to the right, 2 will cause the Overlay to move two full widths to the right, etc. Negative numbers will cause the Overlay to dodge to the left. This is so that regardless of the current scale it will still dodge by the same amount.
+4. This Input Field controls the Y offset when you look at the Overlay. This number is in "heights", where 1 will cause the Overlay to move by it's full height upwards, 2 will cause the Overlay to move two full heights upwards, etc. Negative numbers will cause the Overlay to dodge downwards. This is so that regardless of the current scale it will still dodge by the same amount.
+5. This Input Field controls the transition speed from the Overlay's rest position to the Offset position and back again.
 
 ====
 ### VR Specific Controls
