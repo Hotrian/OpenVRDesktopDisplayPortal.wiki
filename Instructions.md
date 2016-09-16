@@ -95,9 +95,9 @@ Scale controls the Width and the Height is calculated automatically based on the
 
 1. This Input Field controls the Transparency of the Overlay.
 2. This Input Field controls the Scale of the Overlay.
-3. This Input Field controls the X offset when you look at the Overlay. This number is in "widths", where 1 will cause the Overlay to move by it's full width to the right, 2 will cause the Overlay to move two full widths to the right, etc. Negative numbers will cause the Overlay to dodge to the left. This is so that regardless of the current scale it will still dodge by the same amount.
-4. This Input Field controls the Y offset when you look at the Overlay. This number is in "heights", where 1 will cause the Overlay to move by it's full height upwards, 2 will cause the Overlay to move two full heights upwards, etc. Negative numbers will cause the Overlay to dodge downwards. This is so that regardless of the current scale it will still dodge by the same amount.
-5. This Input Field controls the transition speed from the Overlay's rest position to the Offset position and back again.
+3. This Input Field controls the X offset when you look at the Overlay. This number is in "widths", where 1 will cause the Overlay to move by it's full width to the right, 2 will cause the Overlay to move two full widths to the right, etc. Negative numbers will cause the Overlay to dodge to the left. This is so that regardless of the current scale it will still dodge by the same amount. The Scroll Wheel works but is limited from -5 to 5 on this Input Field. You can enter larger numbers manually if desired.
+4. This Input Field controls the Y offset when you look at the Overlay. This number is in "heights", where 1 will cause the Overlay to move by it's full height upwards, 2 will cause the Overlay to move two full heights upwards, etc. Negative numbers will cause the Overlay to dodge downwards. This is so that regardless of the current scale it will still dodge by the same amount. The Scroll Wheel works but is limited from -5 to 5 on this Input Field. You can enter larger numbers manually if desired.
+5. This Input Field controls the transition speed from the Overlay's rest position to the Offset position and back again. The Scroll Wheel works but is limited from 0.05 to 1 on this Input Field. You can enter smaller or larger numbers manually if desired.
 
 ====
 ### VR Specific Controls
