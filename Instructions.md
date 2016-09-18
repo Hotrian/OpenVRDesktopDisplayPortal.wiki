@@ -1,8 +1,3 @@
-**The following is a list of instructions and controls for OpenVRDesktopDisplayPortal.**
-
-**This article has been updated for v1.0.6 and may contain information on features not available in the current release.**
-
-====
 ### Quick Start
 - Select an Application in the Top Left, as well as control the cropping and width/height of the Target Application.
 - Control the Overlay's position and rotation in the Bottom Left.
