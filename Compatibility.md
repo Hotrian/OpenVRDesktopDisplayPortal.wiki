@@ -105,12 +105,12 @@ Some applications require OVRDDP has been launched as Admin in order to accept C
 
 | App Name     | Clicks Work Normally | Clicks Work as Admin | Mode |
 |:------------ |:--------------------:|:--------------------:|:----:|
-| Task Manager | ☒                    | ☑                   | F    |
-| Unity        | ☑                    | ☑                   | F    |
-| VLC          | ☑                    | ☑                   | FWS  |
-| Windows Explorer | ☑                    | ☑                   | F    |
+| Task Manager | ☒                    | ☑                   | I    |
+| Unity        | ☑                    | ☑                   | I    |
+| VLC          | ☑                    | ☑                   | IMN  |
+| Windows Explorer | ☑                    | ☑                   | I    |
 
 Mode Key:
-- F = Full Interaction
-- W = Window On Top
-- S = Send Clicks Only
+- I = SendInput
+- M = SendMessage
+- N = SendNotifyMessage
