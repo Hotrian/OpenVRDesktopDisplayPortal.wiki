@@ -99,7 +99,7 @@ If you find that grabbing works but mouse does not, try launching OVRDDP as Admi
 ====
 ### Mouse Simulation Support:
 
-If an application below is listed as working, and you find that it does not, first try opening and closing the SteamVR Dashboard Menu (the button below the Touchpad on the Vive Controller), as this seems to fix this issue in many cases. If that does not work, try using a different Interaction Mode. If _that_ does not work, try launching OVRDDP as Admin. The list below is not meant to be complete, as other modes may also work, but the ones listed below should be modes known to work.
+If an application below is listed as working, and you find that it does not, first try opening and closing the SteamVR Dashboard Menu (the button below the Touchpad on the Vive Controller), as this seems to fix this issue in many cases. If that does not work, try using a different Click Simulation API. If _that_ does not work, try launching OVRDDP as Admin. The list below is not meant to be complete, as other modes may also work, but the ones listed below should be modes known to work.
 
 Some applications require OVRDDP has been launched as Admin in order to accept Click Simulation.
 
