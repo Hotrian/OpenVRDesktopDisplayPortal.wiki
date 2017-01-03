@@ -7,7 +7,7 @@
 
 ====
 ### Table of Contents
-- [Desktop Control Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key)
+- [Desktop Controls Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key)
 - [Appearance Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#appearance-settings)
 - [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls)
 - [Hotkeys](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#hotkeys)
@@ -19,7 +19,7 @@
 - [Color Picker](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#color-picker)
 
 ====
-### Desktop Control Key
+### Desktop Controls Key
 ![example](http://i.imgur.com/TV1zcY3.png)
 
 **Almost all elements will give you relevant hints if you hold your cursor over them.**
@@ -41,7 +41,7 @@
 11. This Panel controls Saving and Loading Profiles. To save a new profile. select "New.." from the Dropdown and press Save. This will enable the lower controls which allow you to name the new profile and finalize saving. To Delete a profile, select it and press the Delete button Twice. Once to initiate the deletion process and again to Confirm.
 12. This section controls the Appearance of the Overlay. See [down below](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#appearance-settings) for more information.
 13. These Input Fields control the Crop settings for the Capture Region. Changing these values allows you to customize the capture region so you aren't forced to capture the entire window; you can choose to capture just a region of a window. This is useful for example for cutting off the Controls on a Video Player, when you just want to capture the video.
-14. These Input Fields control the width and height of the Target Application. This can be locked with #18 so the window will automatically be resized to the desired width/height in the event it is resized. This is extremely useful for programs like VLC which change their resolution to match the video being played. Some Applications have a minimum/maximum size or will refuse being resized, but most applications can be resized this way, even if they don't normally allow being resized. A Flash Video for example running in "Full Screen" can be resized, even though you normally wouldn't be allowed to resize it.
+14. These Input Fields control the width and height of the Target Application. This can be locked with #16 so the window will automatically be resized to the desired width/height in the event it is resized. This is extremely useful for programs like VLC which change their resolution to match the video being played. Some Applications have a minimum/maximum size or will refuse being resized, but most applications can be resized this way, even if they don't normally allow being resized. A Flash Video for example running in "Full Screen" can be resized, even though you normally wouldn't be allowed to resize it.
 15. This Button controls whether or not the size of the Target Application's window is locked. You can configure the size using the Input Fields marked as #21. Turning this on will tell OVRDDP to resize the Target Application's window when it has been resized externally.
 16. This Button controls whether or not the aspect ratio of the Target Application's window is locked when resizing it using #14. This can be extremely useful when capturing a video that you want to be smaller, but at the same aspect. Tip for Flash Player and other players: Full screen your video, target it, lock the aspect, then resize the height. This will let you resize say a 1080p video to 360p while maintaining the same aspect. This works great for sites like YouTube, Hulu, or Netflix, as well as players like VLC.
 
