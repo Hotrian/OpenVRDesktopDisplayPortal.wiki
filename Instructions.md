@@ -7,7 +7,7 @@
 
 ====
 ### Table of Contents
-- [Desktop Controls Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-control-key)
+- [Desktop Controls Key](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#desktop-controls-key)
 - [Appearance Settings](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#appearance-settings)
 - [VR Specific Controls](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#vr-specific-controls)
 - [Hotkeys](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Instructions#hotkeys)
